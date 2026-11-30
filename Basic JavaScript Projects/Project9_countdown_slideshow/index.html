@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>COUNTDOWN | SLIDESHOW</title>
+        <script src="./JS/main.js" defer></script>
+        <link rel="stylesheet" href="./CSS/main.css">
+      
+    </head>
+
+    <body>
+   
+
+<h3>Automatic slide Show</h3>
+<div class="slideshow-container"><!--Slideshowmain-container start-->
+
+
+
+<div class="mySlides fade"><!--container for image/number/caption/text start-->
+
+    <div class="numbertext">1 / 3</div> <!--text showing on the number of picture you are sliding through eg here is 3 images and this is the first image/ This number shows over the image-->
+    <img src="./Image/car1.jpg" style="width:100%" ><!--this is the iamge source container and have an image: the widthstyle on 100% ensures that the image takes the whole width of the web page-->
+    <div class="text">Caption Text</div><!--container for the caption text showing over the image-->
+
+
+</div><!-- end container for image/number/caption/text end-->
+
+
+<div class="mySlides fade"><!--container for image/number/caption/text start-->
+
+    <div class="numbertext">2 / 3</div> <!--text showing on the number of picture you are sliding through eg here is 3 images and this is the first image/ This number shows over the image-->
+    <img src="./Image/car2.jpg" style="width:100%" ><!--this is the iamge source container and have an image: the widthstyle on 100% ensures that the image takes the whole width of the web page-->
+    <div class="text">Caption Text</div><!--container for the caption text showing over the image-->
+
+
+</div><!-- end container for image/number/caption/text end-->
+
+
+
+<div class="mySlides fade"><!--container for image/number/caption/text start-->
+
+    <div class="numbertext">3 / 3</div> <!--text showing on the number of picture you are sliding through eg here is 3 images and this is the first image/ This number shows over the image-->
+    <img src="./Image/car3.jpg" style="width:100%" ><!--this is the iamge source container and have an image: the widthstyle on 100% ensures that the image takes the whole width of the web page-->
+    <div class="text">Caption Text</div><!--container for the caption text showing over the image-->
+
+
+
+</div><!-- end container for image/number/caption/text end-->
+
+<br>
+
+<div style="text-align: center"> <!--separate container below the slideshow main container for showing the current slide and highlighting it: START-->
+
+
+<span class="dot" ></span> <!--clickable button for prev & next slide:  onclick="currentSlide(1)"-->
+<span class="dot"></span>  <!--clickable button for prev & next slide:   onclick="currentSlide(2)"-->
+<span class="dot"></span>  <!--clickable button for prev & next slide:   onclick="currentSlide(3)"-->
+
+</div> <!--separate container below the slideshow main container for showing the current slide and highlighting it: END-->
+</div><!--Slideshowmain-container end-->
+
+<br>
+
+
+
+   
+        <h3>Timer !!!!</h3>
+        <p> How many seconds will you like to set your alarm clock to</p>
+        <input id="seconds" value=""/>
+        <br>
+        <br>
+        <p id="timer"></p>
+        <button onclick="myCount()">Timer !</button>
+        <br>
+        <br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <br>
+        <br>
+    </body>
+    
+</html>

@@ -1,0 +1,118 @@
+*{box-sizing: border-box;}
+
+body{font-family:Verdana, Geneva, Tahoma, sans-serif;}
+
+
+.myslides { display:none;} /* hides the container for the images/caption/test by default*/
+
+img {vertical-align: middle;}
+
+.slideshow-container {
+
+    max-width:1000px;
+    position: relative;
+    margin:auto;
+}
+
+.text {
+    
+    color:#0cd15e;
+    font-size: 25px;
+    padding: 38px 12px;
+    position:absolute;
+    bottom:8px;
+    width:100%;
+    text-align: center;
+
+} 
+
+.numbertext {
+    color:rgb(12, 204, 76);
+    font-size:22px;
+    padding: 8px 12px;
+    position:absolute;
+    top:0;
+}
+
+
+.dot{
+    background-color: #bbb; /*background color of the dot*/
+    height: 15px;/*This defines the height of the dot size*/
+    width:15px; /*This defines the width of the dot size*/
+    border-radius: 50%; /*This creates a circle border radius of equal height and weight: remember to active the height and width assighned but be same value*/
+    margin: 0 2px; /*This defines the margin of each dot relative to each other*/
+    display:inline-block; /*This defines how the dots are display as in-line block*/
+    transition: background-color 0.6 ease;
+
+}
+
+.active{background-color: tomato;}
+
+.fade{
+    animation-name:fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {opacity: .4}
+    to {opacity: 1}
+}
+
+@media only screen and (max-width: 300px) {
+    .text{font-size:11px;}
+}
+
+
+
+
+
+
+/*.prev, .next {
+
+cursor:pointer;
+position:absolute;
+top: 50%;
+color:green;
+width:auto;margin-top: -22px;
+padding: 16px;
+font-weight: bold;
+font-size: 18px;
+transition: 0.6s ease;
+border-radius: 0 3px 3px 0;
+user-select: none;
+}*/
+
+
+.next{ 
+    right: 0; /* This positions and ensures that the next button is at the end of the right side of the page width */
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover { /*This styles the hover for effect prev and next arrow : */
+background-color: rgba(0,0,0,0.8); /* This gives a transparent background to the prev and next arrow*/
+
+}
+
+
+
+
+
+/*.active/*This ensures that the hover effect background color is permanent on the first dot */
+/*but comes into effect as the others are hovered over,.dot:hover { /*This assigns the hover effect on the dot*/
+
+   /* background-color: #717171;}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/**/
