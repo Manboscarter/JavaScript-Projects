@@ -1,0 +1,49 @@
+h3{
+    text-align: center;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+.main-container{
+
+    background-color: green;
+    width:500px;
+    height:400px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 90px 0px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.inside-container{
+    width:250px;
+    height:200px;
+    background-color: tomato;
+    margin-left: auto;
+    margin-right: auto; 
+     display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    
+}
+
+#btn {
+    color:white;
+    background-color: green;
+    height:40px;
+    width:150px;
+    border-radius: 20px ;
+    text-transform: uppercase;
+   
+
+
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

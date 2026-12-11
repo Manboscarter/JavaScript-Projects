@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial=1.0">
+        <title>HTML | FORM </title>
+        <link rel="stylesheet" href="./CSS/index.css">
+        <script src="./JS/main.js" defer></script>
+    </head>
+<body>
+<!--  -->
+    
+    <h3>Form Assignment</h3>
+    <p>HTML form with HTML validation.</p>
+    <p>Click on the submit button without filling the input field to see effect. </p>
+    <form>
+        <label for="fname">First Name:</label> <!-- for=fname is the id tag -->
+        <br>
+        <input type="text" id="fname" name="fname" required> <!-- text  allows text input: id is the tag connecting the selected input to the fname as both has same tag identifier-->
+        <!-- fname is the name given the server for processing the form -->
+         <!--required: This is a html form validation that ensure you receive a message on the input filed for you to fill out your details  -->
+        <br>
+        <br>
+        <label for="lname">Last Name:</label><!-- for=fname is the id tag -->
+        <br>
+        <input type="text" id="lname" name="lname" required><!-- text  allows text input: id is the tag connecting the selected input to the lname as both has same tag identifier -->
+        <!-- lname is the name given the server for processing the form -->
+         <!--required: This is html validation  -->
+        <br>
+        <br>
+        <input type="submit" value="Submit"> <!--value is the label button name  -->
+        <!-- type is the submit -->
+    </form>
+    <br>
+
+<hr>
+<!--  -->
+<p>exaMPLE 2</p>
+<form>
+<p>Beside html, css and Javascript, please select another programming language you will like to learn a developer.</p>
+<br>
+<input type="radio" id="pname" name="p_language" value="Python" required>
+<!-- radio button allows selectable radio input: id is the tag connecting the selected input to the pname of the radio id as both has same tag identifier -->
+<!-- pname is the name given the server for processing the form -->
+<!--value="Python": this is the value that will be sent on the server;Provides the selected answer to the server  -->
+<!--p_language: This groups all the mutiple selectable programming language together -->
+  <!--required: This is html validation  -->
+
+
+<label for="pname">Python</label>
+<br>
+<br>
+<input type="radio" id="csharp" name="p_language" value="C#" required><!-- radio button allows selectable radio input: id is the tag connecting the selected input to the csharp of the radio id as both has same tag identifier -->
+<!-- pname is the name given the server for processing the form -->
+  <!--required: This is html validation  -->
+
+
+
+<label for="csharp">C#</label>
+<br>
+<br>
+<input type="radio" id="java_" name="p_language" value="Java" required>
+<label for="java_">Java</label>
+<br>
+<br>
+<input type="submit" value="Submit" style="margin-left: 60px;">
+
+</form>
+
+<hr>
+<p>EXAmple 3</p>
+
+<form>
+<label for="dob">Date: &nbsp; </label>
+
+<input type="date" id="dob" name="dob" required>
+  <!--required: This is html validation  -->
+
+<br>
+<br>
+<input type="submit"  value="Submit" style="margin-left:60px; ">
+</form>
+<br>
+<br>
+
+<hr>
+<p>eXaMpLe 4</p>
+<p>HTML Alert Validation using javascript</p>
+<p>Click on the submit button without filling out the details </p>
+
+<!--  -->
+
+<form name="form_4" action="/action_page.php" onsubmit="return myValidateForm()" method="post">
+<!-- on submit is a function that validates the form -->
+
+<label for="f_name">First Name:</label> 
+<br>
+<input type="text" id="f_name" name="f_name">
+<br>
+<br>
+<label for=l_name>Last Name:</label>
+<br>
+
+<input type="text" id="l_name" name="f_name">
+<br>
+<br>
+<input type="submit" value="Submit" style="margin-left:60px">
+</form>
+
+
+    <br><br><br>
+</body>
+
+
+
+</html>

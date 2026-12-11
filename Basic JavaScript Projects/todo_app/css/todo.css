@@ -1,0 +1,46 @@
+html {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+body{
+    max-width: 500px;
+    margin:0 auto;
+    min-height:100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+input{
+    padding-top:30px;
+    width:500px;
+    height:60px;
+    font-size: 40px;
+    border: 0;
+}
+
+input:focus{
+
+    outline:none;
+}
+
+li{
+    text-align:left;
+    font-size:40px;
+    list-style: none;
+    margin:0px;
+}
+
+.foot{
+    border:2px solid red;
+    background-color: green;
+    color:white;
+    background-image: linear-gradient(to left, green, red);
+    border-radius: 30px 0;
+    padding: 4px;
+}
+
+
+.main{
+    flex:1;
+}

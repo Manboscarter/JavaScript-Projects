@@ -1,0 +1,224 @@
+body{
+    text-align: center;
+    opacity:1;
+    transition: 10s;
+}
+
+body.fade-out{
+
+    opacity:0;
+    transition:none;
+}
+
+/*html{
+    background-color: green;
+    color:white;
+}*/
+
+.form-container{
+
+    border: 2px solid green;
+    width:400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 40px;
+    
+}
+
+
+.popup{
+
+    
+    border: 2px solid green;
+    width: 300px;
+    height:450px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 40px;
+    display:none;
+    margin-bottom: 300px;
+
+}
+
+
+.popup input[type=text], .popup input[type=tel]{
+    width:100%;
+    margin: 0px 0px 10px 0px;
+    border:none;
+    background: #f1f1f1;
+    padding: 5px;
+}
+
+
+
+*{
+    box-sizing: border-box;
+}
+
+.btn_cancel {
+    background-color: red;
+}
+.myform2 .btn, .myform2 .btn_cancel {
+    color:white;
+    padding:10px 5px;
+    width:100%;
+    opacity:0.8;
+    
+
+}
+
+.btn {
+    background-color: green;
+}
+
+.open_button{
+    background-color: aquamarine;
+    color:rgb(243, 8, 59);
+    padding:10px 5px;
+    width:280px;
+    opacity:0.8;
+    font-size:20px;
+    margin-bottom: 50px;
+}
+
+.circle-container {
+    background-color: green;
+    color: white;
+    height: 500px;
+    width: 400px;
+    margin: auto;
+    position: relative;
+}
+
+.circle {
+    margin-top:50px;
+    background-color: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    animation:mymove 5s infinite;
+}
+
+@keyframes mymove{
+  0% {
+        top: 0px;
+        left: 0px;
+    }
+
+    25% {
+        top: 400px;
+        left: 0px;
+    }
+
+    50% {
+        top: 400px;
+        left: 350px;
+    }
+
+    75% {
+        top: 0px;
+        left: 350px;
+    }
+
+    100% {
+        top: 0px;
+        left: 0px;
+    }
+}
+
+
+.image{
+    width:30px;
+    height:40px;
+   justify-content: center;
+   align-items: center;
+   border: 2px solid tomato;
+   height:900px;
+   width:900px;
+    padding:30px;
+   margin-left:auto;
+    margin-right: auto;
+    overflow:hidden;
+}
+@keyframes zoominoutsinglefeatured {
+    0% {
+        transform: scale(1, 1);
+    }
+
+    50% {
+        transform: scale(1.2, 1.2);
+    }
+
+    100% {
+        transform: scale(1, 1);
+    }
+}
+
+#picture {
+    width: 300px;
+    height: 200px;
+    animation: zoominoutsinglefeatured 15s forwards;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+.menu a{
+
+    display:inline-block;
+    text-decoration: none;
+    background-color: green;
+    color: white;
+    padding:10px;
+    border-radius:10px 0px;
+}
+
+.menu{
+    background-color: black;
+   padding:10px;
+  
+}
+
+.slideshow{
+    margin:50px auto;
+   
+    width:740px;
+    height: 640px;
+    padding: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    overflow:hidden;
+    position:relative;
+    
+}
+
+.slideshow > div { 
+  position: absolute; 
+  top: 10px; 
+  left: 10px; 
+  right: 10px; 
+  bottom: 10px; 
+}
+
+
+img{
+    width:550px;
+    height:550px;
+    margin-top:40px;
+}
+
+.sticky{
+    position:sticky;
+    top:0;
+    background-color: red;
+    color:white;
+    padding:30px;
+    margin-top: 30px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    z-index:100; /*enusresthat the sticky note stay ontop as out info on the page scrolls through it*/
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JQUERY</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    </head>
+
+
+
+    <script>
+<!--  -->
+<!--jquery function declaration-->
+
+        $(document).ready(function(){ 
+
+<!-- instructing jquery to append this on the html section  -->
+            $("html").append( 
+
+<!-- insert on the body section the div container containing paragraphs below -->
+           
+
+"<body>\
+            <div id='container'>\
+                <div id='inner'>\
+                    <h1>Basic JQUERY</h1>\
+                    <p>Paragraph 1</p>\
+                    <p>Paragraph 2</p>\
+                    <p id= 'p3'> Paragraph 3<br>click me to hide slowly</p>\
+                    </div>\
+                    </div>\
+                    </body>"
+
+);
+
+<!-- change the font color and back-ground color on all paragraph -->
+
+$("p").css({"color":"white", "background-color":"green",});
+
+
+<!-- hides the paragraph 3 slowly on the click of button -->
+$("#p3").click(function() {
+
+                           $("#p3").hide("slow"); });
+
+        });
+    
+
+    </script>
+
+</html>
